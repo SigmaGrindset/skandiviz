@@ -1,0 +1,21 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output (extend once the stack is chosen)
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+.venv/
+
+# Logs
+*.log
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
